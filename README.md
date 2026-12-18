@@ -43,4 +43,6 @@ Recent training: Anthropic's **Claude Forward Deployed Engineer** learning path 
 
 Have an AI prototype that worked on five examples and stalled, or an AI engineer role that's been open for more than a month? Score the workflow with the free two-minute [Workflow Scorecard](https://ghanemzadeh.com/scorecard/), then book a free [15-minute Scoping Call](https://ghanemzadeh.com/call/). The [FDE Sprint](https://eupraxic.com/fde-sprint/) page has the ten days, the price and the next kickoff.
 
+Also open to full-time forward deployed and product leadership roles.
+
 📫 ghanemzadeh@gmail.com · [ghanemzadeh.com](https://ghanemzadeh.com/) · [eupraxic.com](https://eupraxic.com/) · [LinkedIn](https://www.linkedin.com/in/ghanemzadeh/) · [X](https://x.com/ghanemzadeh) · [FDE newsletter](https://newsletter.eupraxic.com/)
