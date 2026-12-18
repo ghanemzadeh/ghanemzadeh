@@ -6,10 +6,11 @@
 
 - **[The FDE Sprint](https://eupraxic.com/fde-sprint/)**, delivered through Eupraxic. One workflow, ten business days, fixed scope and a fixed price. The Brief is signed on Day 1, a prototype runs on your data by Day 5, and the pull request lands in your repo on Day 10. Full refund if there's no working prototype by Day 5, or if the workflow isn't running to its acceptance criteria by Day 10.
 - **[Forward Deployed AI Engineering](https://www.amazon.com/dp/1809310164/)** (Packt, November 2026). The working guide to the FDE role: what the job is, how the work is done, and how to break in. Templates, prompts and an eval harness from the book are in **[ai-fde](https://github.com/ghanemzadeh/ai-fde)**.
+- **Articles**. I write about forward deployed engineering (FDE), deployment strategists (DS), forward deployed product managers (FDPM), enterprise AI, AI transformation and applied AI, on the [Eupraxic blog](https://eupraxic.com/blog/) and as [X articles](https://x.com/ghanemzadeh/articles).
+- **[The FDE newsletter](https://newsletter.eupraxic.com/)** (Forward Deployed Engineering Notes). About deploying AI, for founders who want one in production and for engineers moving into FDE, FDPM (forward deployed product manager) or DS (deployment strategist) roles.
 - **[Vectig](https://vectig.com/)**. Investor updates and runway forecasting for early-stage founders, built solo with Claude Code. It's the test bench for the Sprint: most workflow patterns I ship into a client's codebase have run in Vectig first.
 - **[Daily Wisdom](https://ghanemzadeh.com/books/daily-wisdom/)**. 366 one-page meditations on mental models, misjudgment and money, for founders, investors and managers. Out now on Kindle, in paperback and in hardcover.
 - **[Founder Mode](https://ghanemzadeh.com/book/)**. The history of calibrated founder involvement, from HP to NVIDIA, and what the great companies paid for it. The first two chapters are free now.
-- **[The FDE newsletter](https://newsletter.eupraxic.com/)** (Forward Deployed Engineering Notes). About deploying AI, for founders who want one in production and for engineers moving into FDE, FDPM (forward deployed product manager) or DS (deployment strategist) roles.
 
 ## Things I've built for myself
 
